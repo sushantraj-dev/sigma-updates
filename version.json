@@ -1,9 +1,9 @@
 {
-  "version": "0.1.102",
-  "tag": "v0.1.102",
-  "file": "picxele-edits-code-0.1.102.zip",
-  "sha256": "c37e591cce519d6a405ef6e1f98f0d9d3825d4bb8227ddcc54c7770d20368917",
-  "size": 2117990,
-  "notes": "Code only, no installer needed. A download is only reported as finished when a real video file is there: a half-written .part is removed and the panel says the download stopped. Rishi saves safe names and asks for H.264 + AAC, so the file plays in QuickTime. Open in the editor brings the project tab to the front. Checksum: sha256 c37e591cce519d6a405ef6e1f98f0d9d3825d4bb8227ddcc54c7770d20368917",
-  "updatedAt": "2026-12-29T11:45:00Z"
+  "version": "0.1.103",
+  "tag": "v0.1.103",
+  "file": "picxele-edits-code-0.1.103.zip",
+  "sha256": "c301e3c28c56b4cac3d3c5005b74f11c456d7977d0b3feda27e08ba42f6661ab",
+  "size": 2118238,
+  "notes": "Code only, no installer needed. The update check now carries the checksum through to the install step, so Update works on every build from here without the manifest working around it. Same fixes as 0.1.102: a download is only finished when a real video file is there, Rishi saves safe names and asks for H.264 + AAC, Open in the editor brings the project tab to the front. Checksum: sha256 c301e3c28c56b4cac3d3c5005b74f11c456d7977d0b3feda27e08ba42f6661ab",
+  "updatedAt": "2026-12-29T11:47:00Z"
 }
