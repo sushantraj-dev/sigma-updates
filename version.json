@@ -1,9 +1,9 @@
 {
-  "version": "0.1.99",
-  "tag": "v0.1.99",
-  "file": "picxele-edits-code-0.1.99.zip",
-  "sha256": "863eb54d21e22eeef7de23a1b8327dca9525beff3201e2f52f1f1000a1a2811d",
-  "size": 2112053,
-  "notes": "Code only, no installer needed. The app now reads this public feed with no token, so Update works with nothing to sign in to. Everything from 0.1.98 is included.",
-  "updatedAt": "2026-12-29T08:47:00Z"
+  "version": "0.1.102",
+  "tag": "v0.1.102",
+  "file": "picxele-edits-code-0.1.102.zip",
+  "sha256": "c37e591cce519d6a405ef6e1f98f0d9d3825d4bb8227ddcc54c7770d20368917",
+  "size": 2117990,
+  "notes": "Code only, no installer needed. A download is only reported as finished when a real video file is there: a half-written .part is removed and the panel says the download stopped, instead of handing back the fragment. Rishi saves safe names (letters, digits, dash, underscore) and asks for H.264 + AAC, so the file plays in QuickTime. Open in the editor brings the project tab to the front, and a file name with a question mark now loads.",
+  "updatedAt": "2026-12-29T11:40:00Z"
 }
