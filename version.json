@@ -4,6 +4,6 @@
   "file": "picxele-edits-code-0.1.102.zip",
   "sha256": "c37e591cce519d6a405ef6e1f98f0d9d3825d4bb8227ddcc54c7770d20368917",
   "size": 2117990,
-  "notes": "Code only, no installer needed. A download is only reported as finished when a real video file is there: a half-written .part is removed and the panel says the download stopped, instead of handing back the fragment. Rishi saves safe names (letters, digits, dash, underscore) and asks for H.264 + AAC, so the file plays in QuickTime. Open in the editor brings the project tab to the front, and a file name with a question mark now loads.",
-  "updatedAt": "2026-12-29T11:40:00Z"
+  "notes": "Code only, no installer needed. A download is only reported as finished when a real video file is there: a half-written .part is removed and the panel says the download stopped. Rishi saves safe names and asks for H.264 + AAC, so the file plays in QuickTime. Open in the editor brings the project tab to the front. Checksum: sha256 c37e591cce519d6a405ef6e1f98f0d9d3825d4bb8227ddcc54c7770d20368917",
+  "updatedAt": "2026-12-29T11:45:00Z"
 }
