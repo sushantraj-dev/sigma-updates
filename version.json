@@ -1,9 +1,9 @@
 {
-  "version": "0.1.100",
-  "tag": "v0.1.100",
-  "file": "picxele-edits-code-0.1.100.zip",
-  "sha256": "66b5368255a6763033227a35d3fd84863daa996726a4f187759490ea81a69f51",
-  "size": 2113696,
-  "notes": "Code only, no installer needed. The clips grid now takes the auto-clip pipeline records directly and the progress bar fills the whole run instead of stopping at 80 percent. A YouTube bot-block on a link now says what YouTube said instead of a generic error.",
-  "updatedAt": "2026-12-29T09:59:00Z"
+  "version": "0.1.99",
+  "tag": "v0.1.99",
+  "file": "picxele-edits-code-0.1.99.zip",
+  "sha256": "863eb54d21e22eeef7de23a1b8327dca9525beff3201e2f52f1f1000a1a2811d",
+  "size": 2112053,
+  "notes": "Code only, no installer needed. The app now reads this public feed with no token, so Update works with nothing to sign in to. Everything from 0.1.98 is included.",
+  "updatedAt": "2026-12-29T08:47:00Z"
 }
